@@ -2,7 +2,7 @@
 
 Multi-page eCommerce storefront based on the **Learts** handmade-shop HTML template (third-party template; check its licence before using it for a client).
 
-**Live demo:** https://kushik12debnath-bit.github.io/leartskodi/
+**Live demo:** https://ziprion-tech.github.io/leartskodi/
 
 ## Stack
 HTML, CSS, jQuery plugins (`assets/`), no build step.
